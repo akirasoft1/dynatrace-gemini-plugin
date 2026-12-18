@@ -1,0 +1,19 @@
+{
+  "name": "dynatrace-observability",
+  "displayName": "Dynatrace",
+  "version": "0.1.0",
+  "description": "Investigate incidents, check release health and find wasted cloud capacity with live Dynatrace data. Read-only skills for root cause analysis, error budgets and Kubernetes and Google Cloud efficiency.",
+  "author": {
+    "name": "Dynatrace",
+    "url": "https://www.dynatrace.com"
+  },
+  "homepage": "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server",
+  "repository": "https://github.com/akirasoft1/dynatrace-gemini-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["dynatrace", "observability", "root-cause-analysis", "slo", "release-health", "finops", "kubernetes"],
+  "skills": [
+    "./skills/dynatrace-cloud-finops-drift/SKILL.md",
+    "./skills/dynatrace-davis-root-cause/SKILL.md",
+    "./skills/dynatrace-slo-release-health/SKILL.md"
+  ]
+}
